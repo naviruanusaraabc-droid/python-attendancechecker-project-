@@ -51,7 +51,13 @@ def main() -> None:
 
 
 
-    print("\n--- Attendance Report ---")
+    print("\nAttendance Report")
+    
+    student_course = input("Enter student course: ").strip()
+    while not student_course:
+        print("Error: Course name cannot be empty.")
+        student_course = input("Enter student course: ").strip()
+
     print(f"Student Name: {student_name}")
     print(f"Attendance: {attendance_percentage:.2f}%")
     print(f"Status: {eligibility_status}")
